@@ -14,8 +14,14 @@
 * Camera MixGroups
   * 4 groups are available for easily syncing changes across multiple cameras
   * Groups can be selected on a per-camera basis, or selected for all by the master control in the bottom right
-  * Users may opt to enable MixGroup sync to store a preset for a camera and recall it to others
+  * Users may opt to enable MixGroup sync at the bottom to store a preset for a camera and recall it to others
+
+### Bottom Controls
 * Tone
   * Users can press the `Tone Cameras` button at the bottom to switch to Tone Mode. In Tone Mode the screen has a green overlay, and tapping a camera will replace the mixbus output to a dedicated mixbus with oscillator signal. At the time of writing the button is hard-coded to draw it from mixbus 13 (and can be changed in `CameraTone.lua`)
   * Users should also be sure to enable the oscillator and route it to that mixbus
   * Tapping a camera a second time will restore the output to the appropriate mixbus
+  * Tapping `Tone Cameras` a second time will exit Tone Mode
+* Clear Cameras
+  * The `Clear Selection` button will enter/exit Clear Mode with identical operation to Tone Mode. Clearing a camera will disable all button's associated channels from that camera's mixbus
+  * The `Clear All Mixes` button automatically clears all cameras
