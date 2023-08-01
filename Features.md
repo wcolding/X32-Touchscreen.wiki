@@ -23,5 +23,5 @@
   * Tapping a camera a second time will restore the output to the appropriate mixbus
   * Tapping `Tone Cameras` a second time will exit Tone Mode
 * Clear Cameras
-  * The `Clear Selection` button will enter/exit Clear Mode with identical operation to Tone Mode. Clearing a camera will disable all button's associated channels from that camera's mixbus
+  * The `Clear Selection` button will enter/exit Clear Mode with identical operation to Tone Mode. Clearing a camera will disable every button's associated channels from that camera's mixbus
   * The `Clear All Mixes` button automatically clears all cameras
